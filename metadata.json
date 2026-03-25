@@ -1,0 +1,7 @@
+{
+  "name": "Flowify-Desktop AI",
+  "description": "Modern AI-powered automation platform for freelancers and solopreneurs to streamline their workflows.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
