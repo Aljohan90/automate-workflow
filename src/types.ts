@@ -1,8 +1,8 @@
-export type ViewState = 'dashboard' | 'workflows' | 'editor' | 'visual-editor' | 'templates' | 'community' | 'settings' | 'prompt-builder' | 'research-hub' | 'dictation-notes';
+export type ViewState = 'dashboard' | 'workflows' | 'editor' | 'visual-editor' | 'templates' | 'community' | 'settings' | 'prompt-builder' | 'research-hub' | 'dictation-notes' | 'connected-apps';
 
 export interface WorkflowNode {
   id: string;
-  type: 'trigger' | 'action' | 'condition' | 'ai-cloud' | 'ai-local' | 'android-system' | 'wifi' | 'bluetooth' | 'volume' | 'brightness' | 'ai-agent';
+  type: 'trigger' | 'action' | 'condition' | 'ai-cloud' | 'ai-local' | 'android-system' | 'wifi' | 'bluetooth' | 'volume' | 'brightness' | 'ai-agent' | 'ai-researcher' | 'ai-coder' | 'ai-writer' | 'ai-analyst' | 'ai-orchestrator';
   label: string;
   subLabel: string;
   x: number;
@@ -14,6 +14,7 @@ export interface WorkflowEdge {
   id: string;
   from: string;
   to: string;
+  label?: string;
 }
 
 export interface Workflow {

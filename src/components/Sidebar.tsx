@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { LayoutDashboard, GitMerge, LayoutTemplate, Users, Settings, Zap, Terminal, Search, Mic } from 'lucide-react';
+import { LayoutDashboard, GitMerge, LayoutTemplate, Users, Settings, Zap, Terminal, Search, Mic, Share2 } from 'lucide-react';
 import { ViewState } from '../types';
 
 interface SidebarProps {
@@ -17,6 +17,7 @@ export function Sidebar({ currentView, onViewChange }: SidebarProps) {
     { id: 'workflows', label: 'My Workflows', icon: GitMerge },
     { id: 'community', label: 'Community', icon: Users },
     { id: 'dictation-notes', label: 'Dictation Notes', icon: Mic },
+    { id: 'connected-apps', label: 'Connected Apps', icon: Share2 },
   ];
 
   return (

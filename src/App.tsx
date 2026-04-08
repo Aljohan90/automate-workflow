@@ -14,6 +14,7 @@ import { VisualWorkflowBuilder } from './components/VisualWorkflowBuilder';
 import { PromptBuilder } from './components/PromptBuilder';
 import { ResearchHub } from './components/ResearchHub';
 import { DictationNotes } from './components/DictationNotes';
+import { ConnectedApps } from './components/ConnectedApps';
 import { Settings } from './components/Settings';
 import { FloatingAIChat } from './components/FloatingAIChat';
 import { ViewState } from './types';
@@ -41,6 +42,8 @@ export default function App() {
         return <ResearchHub />;
       case 'dictation-notes':
         return <DictationNotes />;
+      case 'connected-apps':
+        return <ConnectedApps />;
       case 'settings':
         return <Settings onBack={() => setCurrentView('dashboard')} />;
       default:
